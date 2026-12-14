@@ -1,0 +1,47 @@
+1:"$Sreact.fragment"
+3:"static/chunks/app/layout-0fee109528e98e95.js"
+4:I[1833,["177","$3"],"PwaRegistrar"]
+5:I[7121,[],""]
+6:I[4581,[],""]
+:HL["/_next/static/css/1c11e2a3edbb48ee.css","style"]
+2:T940,(function(){
+  if (window.__renovioWatchdog) return;
+  window.__renovioWatchdog = true;
+  setTimeout(function(){
+    if (window.__RENOVIO_APP_MOUNTED__) return;
+    if (document.getElementById('renovio-stuck-overlay')) return;
+    var overlay = document.createElement('div');
+    overlay.id = 'renovio-stuck-overlay';
+    overlay.setAttribute('style', 'position:fixed;inset:0;z-index:99999;display:flex;align-items:center;justify-content:center;background:rgba(15,23,42,.8);font-family:system-ui,sans-serif;padding:16px;');
+    overlay.innerHTML = '<div style="max-width:360px;background:#fff;border-radius:16px;padding:24px;text-align:center;color:#0f172a">'
+      + '<div style="font-size:15px;font-weight:700;margin-bottom:8px">Страница загружается дольше обычного</div>'
+      + '<div style="font-size:12px;line-height:1.5;color:#475569;margin-bottom:16px">Похоже, браузер держит устаревшую копию приложения. Нажмите кнопку — Renovio очистит служебный кэш и откроет свежую версию. Ваши проекты и планы не пострадают.</div>'
+      + '<button id="renovio-stuck-reload" style="width:100%;border:0;border-radius:10px;background:#2563eb;color:#fff;font-size:13px;font-weight:600;padding:12px;cursor:pointer">Очистить кэш и обновить</button>'
+      + '</div>';
+    document.body.appendChild(overlay);
+    document.getElementById('renovio-stuck-reload').addEventListener('click', function(){
+      var done = function(){
+        var url = new URL(window.location.href);
+        url.searchParams.set('r', String(Date.now()));
+        window.location.replace(url.toString());
+      };
+      var cleanup = Promise.resolve();
+      if ('serviceWorker' in navigator) {
+        cleanup = cleanup.then(function(){ return navigator.serviceWorker.getRegistrations(); })
+          .then(function(regs){ return Promise.all(regs.map(function(r){ return r.unregister(); })); });
+      }
+      if ('caches' in window) {
+        cleanup = cleanup.then(function(){ return caches.keys(); })
+          .then(function(keys){ return Promise.all(keys.map(function(k){ return caches.delete(k); })); });
+      }
+      cleanup.catch(function(){}).then(done);
+      setTimeout(done, 3000);
+    });
+  }, 15000);
+})();8:X
+0:{"t":{"t":{"s":"","h":16,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/1c11e2a3edbb48ee.css","precedence":"next"}]],["$","html",null,{"lang":"ru","className":"h-full","children":["$","body",null,{"className":"h-full antialiased","children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}],["$","$L4",null,{}],["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}]}]]}],"p":"$@7","v":null,"s":"$8"}}},"a":"$@9","u":"$@a","b":"no02_qF76gSiOG0UPu9HW"}
+8:300
+a:true
+8:C
+9:0
+7:"$undefined"

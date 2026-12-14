@@ -1,0 +1,8 @@
+Renovio material catalog preview-image sources
+
+Oak / wood floor sample: Maria Kovalets, Unsplash, https://unsplash.com/photos/a-close-up-of-a-wooden-floor-texture-X0tyZwWygHc (Unsplash License).
+Marble tile sample: Marina Reich, Unsplash, https://unsplash.com/photos/white-and-brown-ceramic-tiles-0F5ircXar2g (Unsplash License).
+Stucco wall sample: Umut Hasanoglu, Unsplash, https://unsplash.com/photos/beige-wall-with-rough-stucco-texture-eeqxebHUuKg (Unsplash License).
+Linen / wallpaper texture sample: Annie Spratt, Unsplash, https://unsplash.com/photos/beige-linen-fabric-texture-background-xTaOPMa6wAE (Unsplash License).
+
+Preview photos are loaded from Unsplash when the app is online. If a photo cannot load, the catalog automatically falls back to a local color/pattern sample. These photos are for visual reference only and are not used as 3D PBR texture maps.

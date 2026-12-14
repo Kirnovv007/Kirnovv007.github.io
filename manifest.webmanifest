@@ -1,0 +1,15 @@
+{
+  "id": "/",
+  "name": "Renovio — проектирование ремонта",
+  "short_name": "Renovio",
+  "description": "Офлайн-планировщик квартиры, мебели, отделки и инженерных систем",
+  "lang": "ru",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f4f6fa",
+  "theme_color": "#202b3b",
+  "icons": [
+    { "src": "/renovio-mark.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
